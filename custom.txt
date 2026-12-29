@@ -69,6 +69,8 @@ DOMAIN-SUFFIX,nextdns.io
 DOMAIN-SUFFIX,lenovo.com.cn
 DOMAIN-SUFFIX,f.bank
 DOMAIN-SUFFIX,durev-connect.online
+DOMAIN-SUFFIX,polygon.com
+DOMAIN-SUFFIX,polygonimages.com
 
 # hetzner
 DOMAIN-SUFFIX,hetzner.com
